@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1320"/>
+      <stop offset="55%" stop-color="#111d30"/>
+      <stop offset="100%" stop-color="#060c14"/>
+    </linearGradient>
+    <linearGradient id="wordGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="excelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <linearGradient id="pptGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="pdfGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#be123c"/>
+    </linearGradient>
+    <linearGradient id="pillGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Rounded Marketplace Tile -->
+  <rect x="36" y="36" width="440" height="440" rx="96" fill="url(#bgGrad)" stroke="#1e3a5f" stroke-width="6"/>
+  <rect x="52" y="52" width="408" height="408" rx="82" fill="none" stroke="url(#pillGrad)" stroke-opacity="0.32" stroke-width="2.5"/>
+
+  <!-- Top Mini Header Pill -->
+  <rect x="136" y="84" width="240" height="32" rx="16" fill="#132238" stroke="#24426b" stroke-width="2"/>
+  <text x="256" y="105" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#93c5fd">APA 7 • RUST ARM64</text>
+
+  <!-- 2x2 Crisp Office Suite Tiles (W / X / P / PDF) -->
+  <!-- Word (W) -->
+  <rect x="104" y="136" width="140" height="106" rx="22" fill="url(#wordGrad)"/>
+  <text x="150" y="205" text-anchor="middle" font-family="sans-serif" font-size="54" font-weight="800" fill="#ffffff">W</text>
+  <rect x="190" y="164" width="36" height="6" rx="3" fill="#dbeafe"/>
+  <rect x="190" y="180" width="36" height="6" rx="3" fill="#dbeafe"/>
+  <rect x="190" y="196" width="24" height="6" rx="3" fill="#93c5fd"/>
+  <text x="174" y="229" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#e0f2fe">.DOCX</text>
+
+  <!-- Excel (X) -->
+  <rect x="268" y="136" width="140" height="106" rx="22" fill="url(#excelGrad)"/>
+  <text x="314" y="205" text-anchor="middle" font-family="sans-serif" font-size="54" font-weight="800" fill="#ffffff">X</text>
+  <rect x="352" y="160" width="16" height="16" rx="3" fill="#dcfce7"/>
+  <rect x="374" y="160" width="16" height="16" rx="3" fill="#bbf7d0"/>
+  <rect x="352" y="182" width="16" height="16" rx="3" fill="#bbf7d0"/>
+  <rect x="374" y="182" width="16" height="16" rx="3" fill="#86efac"/>
+  <text x="338" y="229" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#dcfce7">.XLSX</text>
+
+  <!-- PowerPoint (P) -->
+  <rect x="104" y="262" width="140" height="106" rx="22" fill="url(#pptGrad)"/>
+  <text x="150" y="331" text-anchor="middle" font-family="sans-serif" font-size="54" font-weight="800" fill="#ffffff">P</text>
+  <circle cx="206" cy="306" r="20" fill="#ffedd5" fill-opacity="0.35"/>
+  <path d="M206 286 A20 20 0 0 1 226 306 L206 306 Z" fill="#ffffff"/>
+  <text x="174" y="355" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#ffedd5">.PPTX</text>
+
+  <!-- PDF -->
+  <rect x="268" y="262" width="140" height="106" rx="22" fill="url(#pdfGrad)"/>
+  <text x="338" y="325" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="800" fill="#ffffff">PDF</text>
+  <text x="338" y="355" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#ffe4e6">AUDIT + 1.4</text>
+
+  <!-- Bottom Pill Badge -->
+  <rect x="112" y="392" width="288" height="44" rx="22" fill="url(#pillGrad)"/>
+  <text x="256" y="421" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="800" letter-spacing="1.0" fill="#07111e">OFFICE STUDIO</text>
+</svg>

@@ -9,6 +9,7 @@
     <code>Blender 5.0 3D + GPU Video (Rust)</code> &nbsp;&bull;&nbsp;
     <code>PeakCut Live &amp; AI Clipper (Rust)</code> &nbsp;&bull;&nbsp;
     <code>AGY Device Hub / Rescue Bridge (Rust)</code> &nbsp;&bull;&nbsp;
+    <code>AGY Office Studio DOCX/XLSX/PPTX/PDF (Rust)</code> &nbsp;&bull;&nbsp;
     <code>Remotion 4.0 Studio (Rust)</code> &nbsp;&bull;&nbsp;
     <code>Craft Anything + Ghidra 12.1.4</code> &nbsp;&bull;&nbsp;
     <code>CLI-Anything Studio &amp; Hub (Rust)</code> &nbsp;&bull;&nbsp;
@@ -71,6 +72,7 @@ https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/catal
 | **14** | **CLI-Anything Studio & Hub** | `antigravity-plugins-official/plugin/cli-anything` | `1.0.0` | **10 native ARM64 Rust MCP tools + Ported `HKUDS/CLI-Anything` & `cli-hub v0.4.1`:** Instant Rust search & `<3s` streaming tarball installer for **103+ agent-native CLIs** & **5 Capability Matrices** (with Android ARM64 `native_ready`/`remote_api`/`desktop_gui` classifier, `agy-fix-paths` & `SKILL.md` auto-sync), plus full **PEP 420 `cli_anything.<app>` Harness Scaffolder & `52/52` `HARNESS.md` Validator**. |
 | **15** | **PeakCut Pro: Live & AI Clipper** | `antigravity-plugins-official/plugin/peakcut` | `1.0.0` | **12 native ARM64 Rust MCP tools + Enhanced `PeakCut` Live & VOD Engine:** **Hot Live Stream Clipping** (*YouTube Live, Twitch & Kick* while broadcasting via rolling buffer + loudness/chat/`"clipea"` triggers), **`auto_face` Active-Speaker 9:16 Tracking**, `gameplay` PiP & `split` layouts, native **Spanish (`es`) & 25-lang Bionic `sherpa-onnx` + Groq Whisper**, GPU `h264_mediacodec`, Web Studio (`127.0.0.1:8765`) & **Whop Content Rewards** prep. |
 | **16** | **AGY Device Hub (Rescue Bridge)** | `antigravity-plugins-official/plugin/agy-device-hub` | `1.0.0` | **14 native ARM64 Rust MCP tools + `agy-hub` CLI:** Portable cross-device IT diagnostic & rescue hub for **Windows, macOS & Ubuntu/Linux PCs** (LAN, Tailscale & zero-Wi-Fi **USB Tethering** auto-discovery, 1-line Ed25519 onboarding, cross-OS health triage, Base64 UTF-16LE PowerShell & SCP), **other Android phones** (direct **USB-C OTG** via Antigravity APK `UsbManager` bridge `127.0.0.1:45159` or Wireless Debugging Wi-Fi/Hotspot), and **USB-Serial UART** consoles. |
+| **17** | **AGY Office Studio (Rust ARM64)** | `antigravity-plugins-official/plugin/agy-office-studio` | `1.0.0` | **12 native ARM64 Rust MCP tools + `agy-office` CLI (`0` Python / `0` LibreOffice):** Complete offline Office Suite for Android — **Word (`.docx`)** with 6 built-in profiles (**APA 7 Carta/A4**, **IEEE**, **Vancouver**, **Docente**, **Corporativo**), pure-white `Formato 7` tables (`tblHeader` + `cantSplit`), embedded PNG/JPEG figures locked with `keepNext` + `Nota.`, full typographic auditor (`docx_audit`) & normalizer (`docx_normalize`); **Excel (`.xlsx`)** with live formulas (`=SUM`, `=AVERAGE`, `=IF`), currency/percent formats & frozen headers; **PowerPoint (`.pptx`)** deck builder + surgical institutional template editor (`pptx_edit_template`); and standalone **PDF 1.4** (`pdf_export`). |
 
 ---
 
@@ -92,6 +94,7 @@ Each plugin connects its MCP server immediately upon installation (`<1s` zero-da
 | **CLI-Anything Studio & Hub** | `cli-anything setup` *(o vía chat con `cli_anything_setup`; las 10 herramientas MCP en Rust arrancan al instante)* | Instala `click`, `requests`, `pytest`, `prompt_toolkit` y el gestor oficial **`cli-anything-hub v0.4.1`** con sus 5 Matrices de Capacidades, aplica `agy-fix-paths` y precarga los +103 CLIs en `~/.cli-hub`. |
 | **PeakCut Pro: Live & AI Clipper** | `peakcut setup` *(o vía chat con `peakcut_setup`; las 12 herramientas MCP en Rust arrancan al instante)* | Instala `FastAPI`/`Uvicorn`/`SQLAlchemy`, enlaza **`sherpa-onnx v2.0.2` Android Bionic** (`$PREFIX/opt/sherpa-onnx`), levanta el Dashboard Web en `127.0.0.1:8765` y habilita descarga de modelos offline en **Español (`102 MB`)** o **Inglés (`103 MB`)**. |
 | **AGY Device Hub (Rescue Bridge)** | `agy-hub-setup` *(o vía chat con `hub_setup`; las 14 herramientas MCP en Rust arrancan al instante)* | Instala `openssh` + `android-tools` vía `pkg`, genera la llave Ed25519 dedicada (`~/.ssh/agy_device_hub_ed25519`), instala los wrappers `$PREFIX/bin/{agy-hub,agy-hub-setup}` y se enlaza automáticamente con el puente USB OTG del APK (`127.0.0.1:45159`). |
+| **AGY Office Studio (Rust ARM64)** | *0 descargas requeridas* *(las 12 herramientas MCP en Rust + `agy-office` CLI funcionan 100% offline al instante)* | Generación, edición, normalización y auditoría nativa de **Word (`.docx`), Excel (`.xlsx`), PowerPoint (`.pptx`) y PDF 1.4** en Android ARM64 sin Python ni LibreOffice. |
 
 ---
 

@@ -258,13 +258,29 @@
         "logo": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/plugins/agy-adb-bridge/logo.svg",
         "version": "1.0.1",
         "_androidNative": true
+      },
+      {
+        "marketplace": "antigravity-plugins-official",
+        "id": "antigravity-plugins-official/plugin/agy-office-studio",
+        "displayName": "AGY Office Studio (Rust ARM64)",
+        "description": "12 herramientas MCP nativas en Rust ARM64 Bionic (cero Python, cero LibreOffice) para crear, leer, editar, normalizar y auditar toda la suite Office en Android: Word (.docx), Excel (.xlsx con fórmulas reales), PowerPoint (.pptx respetando plantillas universitarias/corporativas) y PDF 1.4 nativo. Incluye 6 perfiles listos (APA 7 Carta/A4, IEEE, Vancouver, Docente y Corporativo) para estudiantes, profesores y profesionales.",
+        "source": {
+          "archive": {
+            "url": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/plugins/agy-office-studio/agy-office-studio.zip?v=1.0.0",
+            "sha256": "3e10823d609daebfa9f9be29cc4eb2ac3e5a53b9c5b8105c708cc4c257c9fa41"
+          }
+        },
+        "plugin": {},
+        "logo": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/plugins/agy-office-studio/logo.svg?v=1.0.0",
+        "version": "1.0.0",
+        "_androidNative": true
       }
     ],
     "groups": [
       {
         "id": "built-for-android",
         "displayName": "Built for Android",
-        "description": "Native ARM64 plugins engineered for Android: Blender 5.0 3D + GPU video studio (Rust), PeakCut Pro Live & AI Clipper (Rust), Remotion 4.0 React video studio (Rust), Ghidra binary analysis, CLI-Anything Studio & Hub (103+ agent CLIs, Rust), ARTEX Dual-Graph AppSec & Blue-Team Defense Suite (Rust + SQLite), Unity 6 Studio + Official CLI, 2D/3D Rust game studio, local GitHub MCP, headless Chromium, cross-device PC/Android/USB-OTG Device Hub (Rust), persistent ADB bridge, and Shizuku.",
+        "description": "Native ARM64 plugins engineered for Android: Blender 5.0 3D + GPU video studio (Rust), PeakCut Pro Live & AI Clipper (Rust), Remotion 4.0 React video studio (Rust), Ghidra binary analysis, CLI-Anything Studio & Hub (103+ agent CLIs, Rust), ARTEX Dual-Graph AppSec & Blue-Team Defense Suite (Rust + SQLite), Unity 6 Studio + Official CLI, 2D/3D Rust game studio, local GitHub MCP, headless Chromium, cross-device PC/Android/USB-OTG Device Hub (Rust), persistent ADB bridge, and Shizuku, and AGY Office Studio (Word/Excel/PowerPoint/PDF + APA 7 templates & auditor, Rust).",
         "memberIds": [
           "antigravity-plugins-official/plugin/agy-video-studio",
           "antigravity-plugins-official/plugin/peakcut",
@@ -280,7 +296,8 @@
           "antigravity-plugins-official/plugin/agy-adb-bridge",
           "antigravity-plugins-official/plugin/chrome-devtools-plugin",
           "antigravity-plugins-official/plugin/android-cli-plugin",
-          "antigravity-plugins-official/plugin/github"
+          "antigravity-plugins-official/plugin/github",
+          "antigravity-plugins-official/plugin/agy-office-studio"
         ]
       }
     ]
@@ -1291,6 +1308,58 @@
           "Escanea la red, el cable USB Tethering y puertos USB OTG para descubrir dispositivos conectables",
           "Genera el comando de 1 linea para vincular mi PC Windows, macOS o Ubuntu y ejecuta un diagnostico completo",
           "Conecta otro telefono Android por cable USB OTG o Depuracion Inalambrica y revisa bateria, crashes y almacenamiento"
+        ]
+      }
+    },
+    "antigravity-plugins-official/plugin/agy-office-studio": {
+      "customization": {
+        "marketplace": "antigravity-plugins-official",
+        "id": "antigravity-plugins-official/plugin/agy-office-studio",
+        "displayName": "AGY Office Studio (Rust ARM64)",
+        "description": "12 herramientas MCP nativas en Rust ARM64 Bionic (cero Python, cero LibreOffice) para crear, leer, editar, normalizar y auditar toda la suite Office en Android: Word (.docx), Excel (.xlsx con fórmulas reales), PowerPoint (.pptx respetando plantillas universitarias/corporativas) y PDF 1.4 nativo. Incluye 6 perfiles listos (APA 7 Carta/A4, IEEE, Vancouver, Docente y Corporativo) para estudiantes, profesores y profesionales.",
+        "source": {
+          "archive": {
+            "url": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/plugins/agy-office-studio/agy-office-studio.zip?v=1.0.0",
+            "sha256": "3e10823d609daebfa9f9be29cc4eb2ac3e5a53b9c5b8105c708cc4c257c9fa41"
+          }
+        },
+        "plugin": {},
+        "logo": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/plugins/agy-office-studio/logo.svg?v=1.0.0",
+        "version": "1.0.0",
+        "_androidNative": true
+      },
+      "plugin": {
+        "name": "agy-office-studio",
+        "displayName": "AGY Office Studio (Rust ARM64)",
+        "version": "1.0.0",
+        "logo": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/plugins/agy-office-studio/logo.svg?v=1.0.0",
+        "description": "12 herramientas MCP nativas en Rust ARM64 Bionic (cero Python, cero LibreOffice) para crear, leer, editar, normalizar y auditar toda la suite Office en Android: Word (.docx), Excel (.xlsx con fórmulas reales), PowerPoint (.pptx respetando plantillas universitarias/corporativas) y PDF 1.4 nativo. Incluye 6 perfiles listos (APA 7 Carta/A4, IEEE, Vancouver, Docente y Corporativo) para estudiantes, profesores y profesionales.",
+        "readme": "# AGY Office Studio (Rust ARM64)\n\nNative **Android ARM64 Bionic** MCP Server & CLI engineered in **100% pure Rust** (zero Python, zero LibreOffice, zero C-FFI dependencies) to create, read, format, normalize, and audit the complete Microsoft Office suite directly on Android:\n\n- **Word (`.docx`)**: Full creation with 6 built-in profiles (**APA 7 Carta**, **APA 7 A4**, **IEEE**, **Vancouver**, **Docente**, **Corporativo**), cover pages, automatic TOC fields, headings, inline `**bold**`/`*italic*`, real Word lists, pure-white **APA Formato 7** tables (`tblHeader` + `cantSplit`), embedded PNG/JPEG figures locked with `keepNext` + *`Nota.`*, hanging-indent references, plus full **typographic QA auditing (`docx_audit`)** and **automated repair (`docx_normalize`)**.\n- **Excel (`.xlsx`)**: Multi-sheet workbooks with real Excel formulas (`=SUM`, `=AVERAGE`, `=IF`, arithmetic), currency/decimal/percent number formatting, frozen header panes, auto-filters, bold total rows, auto-fit column widths, and workbook reading.\n- **PowerPoint (`.pptx`)**: Clean 16:9 deck creation (4 non-AI themes + pure-white APA tables + aspect-fit images), **surgical institutional template editing (`pptx_edit_template`)** that preserves 100% of university/corporate banners and logos, and deck auditing (`pptx_read_audit`).\n- **PDF 1.4 (`pdf_export`)**: Zero-dependency pure-Rust PDF generator with Spanish WinAnsi accents, Carta/A4 margins, APA horizontal-rule tables, page numbers, and optional print-ready HTML preview.\n\n## 12 Native Rust MCP Tools\n\n`office_status` · `office_list_templates` · `docx_create` · `docx_read` · `docx_audit` · `docx_normalize` · `xlsx_create` · `xlsx_read` · `pptx_create` · `pptx_edit_template` · `pptx_read_audit` · `pdf_export`\n\n## CLI Usage on Android\n\n```sh\nagy-office status\nagy-office templates\nagy-office audit-docx tesis.docx apa7\nagy-office read-docx documento.docx\nagy-office read-xlsx planilla.xlsx\nagy-office audit-pptx defensa.pptx\n```\n\nBuilt for **Antigravity for Android** and compatible via MCP stdio (both `Content-Length` and NDJSON framing) with OpenCode, Claude Code, Codex, DeepSeek, and ZCode on Android ARM64.\n",
+        "skills": [
+          {
+            "name": "agy-office-studio",
+            "description": "Complete native Rust ARM64 Microsoft Office Suite for Android (Word .docx, Excel .xlsx, PowerPoint .pptx, PDF 1.4) with 6 templates (APA 7 Carta/A4, IEEE, Vancouver, Docente, Corporativo) and automated QA auditor."
+          }
+        ],
+        "rules": [
+          {
+            "name": "AGENTS.md",
+            "description": "Non-negotiable Office quality rules: APA 7 Formato 7 white tables, keepNext/cantSplit/tblHeader pagination guards, real Excel formulas, institutional PPTX template preservation, and mandatory docx_audit."
+          }
+        ],
+        "mcpServers": [
+          {
+            "serverName": "agy-office-studio",
+            "originalServerName": "agy-office-studio",
+            "pluginName": "agy-office-studio",
+            "pluginVersion": "1.0.0"
+          }
+        ],
+        "suggestedPrompts": [
+          "Crea un trabajo académico completo en Word (.docx) con formato APA 7 (hoja Carta, márgenes 2,54 cm, Times New Roman 12 pt, tabla Formato 7, figura con Nota. y referencias con sangría francesa) y audítalo con docx_audit",
+          "Genera una planilla de Excel (.xlsx) con fórmulas reales (=SUM, =AVERAGE, =IF) para registro de notas docentes o presupuesto mensual con fila de totales y encabezados inmovilizados",
+          "Edita mi presentación universitaria (.pptx) respetando intacta la plantilla y el escudo institucional, actualizando textos e insertando una tabla APA blanca limpia",
+          "Audita este documento Word (.docx) contra normas APA 7 para verificar hoja Carta, márgenes, fuentes, interlineado y tablas, y corrige automáticamente cualquier desvío con docx_normalize"
         ]
       }
     }
