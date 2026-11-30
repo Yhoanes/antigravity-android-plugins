@@ -37,6 +37,22 @@
       },
       {
         "marketplace": "antigravity-plugins-official",
+        "id": "antigravity-plugins-official/plugin/agy-device-hub",
+        "displayName": "AGY Device Hub (Rescue Bridge)",
+        "description": "14 herramientas MCP nativas en Rust ARM64 + CLI `agy-hub`: centro portátil de diagnóstico y rescate para PCs (Windows PowerShell, macOS y Ubuntu/Linux por LAN, Tailscale o cable USB Tethering sin Wi-Fi), otros teléfonos Android (por cable USB-C OTG vía puente `UsbManager` de Antigravity o Depuración Inalámbrica Wi-Fi/Hotspot) y consolas USB-Serial UART.",
+        "source": {
+          "archive": {
+            "url": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/plugins/agy-device-hub/agy-device-hub.zip?v=1.0.0",
+            "sha256": "ecd410b0710e9675f2daf79c27e06e4ffab78291e264bf3accecde8b5a89b95b"
+          }
+        },
+        "plugin": {},
+        "logo": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/plugins/agy-device-hub/logo.svg?v=1.0.0",
+        "version": "1.0.0",
+        "_androidNative": true
+      },
+      {
+        "marketplace": "antigravity-plugins-official",
         "id": "antigravity-plugins-official/plugin/agy-remotion",
         "displayName": "Remotion Studio Android",
         "description": "10 herramientas MCP nativas en Rust ARM64 + Motor oficial Remotion 4.0.544 porteado a Android (compositor Rust musl + Chromium Headless + GPU h264_mediacodec) y Skills oficiales de Remotion para programar, previsualizar en vivo y renderizar videos React/TypeScript a 60 FPS.",
@@ -248,10 +264,11 @@
       {
         "id": "built-for-android",
         "displayName": "Built for Android",
-        "description": "Native ARM64 plugins engineered for Android: Blender 5.0 3D + GPU video studio (Rust), PeakCut Pro Live & AI Clipper (Rust), Remotion 4.0 React video studio (Rust), Ghidra binary analysis, CLI-Anything Studio & Hub (103+ agent CLIs, Rust), ARTEX Dual-Graph AppSec & Blue-Team Defense Suite (Rust + SQLite), Unity 6 Studio + Official CLI, 2D/3D Rust game studio, local GitHub MCP, headless Chromium, persistent ADB bridge, and Shizuku.",
+        "description": "Native ARM64 plugins engineered for Android: Blender 5.0 3D + GPU video studio (Rust), PeakCut Pro Live & AI Clipper (Rust), Remotion 4.0 React video studio (Rust), Ghidra binary analysis, CLI-Anything Studio & Hub (103+ agent CLIs, Rust), ARTEX Dual-Graph AppSec & Blue-Team Defense Suite (Rust + SQLite), Unity 6 Studio + Official CLI, 2D/3D Rust game studio, local GitHub MCP, headless Chromium, cross-device PC/Android/USB-OTG Device Hub (Rust), persistent ADB bridge, and Shizuku.",
         "memberIds": [
           "antigravity-plugins-official/plugin/agy-video-studio",
           "antigravity-plugins-official/plugin/peakcut",
+          "antigravity-plugins-official/plugin/agy-device-hub",
           "antigravity-plugins-official/plugin/agy-remotion",
           "antigravity-plugins-official/plugin/craft-anything",
           "antigravity-plugins-official/plugin/cli-anything",
@@ -1215,6 +1232,65 @@
           "Inicia el Dashboard Web de PeakCut Pro en 127.0.0.1:8765 y verifica el estado de la GPU Android y los modelos de voz en español",
           "Monitorea en vivo un stream de Kick o Twitch haciendo clipping en caliente con seguimiento facial 9:16 y subtítulos hype en español",
           "Recorta los mejores momentos virales de este video de YouTube a 9:16 con auto_face, prepáralos para Whop Content Rewards y expórtalos a mi Galería"
+        ]
+      }
+    },
+    "antigravity-plugins-official/plugin/agy-device-hub": {
+      "customization": {
+        "marketplace": "antigravity-plugins-official",
+        "id": "antigravity-plugins-official/plugin/agy-device-hub",
+        "displayName": "AGY Device Hub (Rescue Bridge)",
+        "description": "14 herramientas MCP nativas en Rust ARM64 + CLI `agy-hub`: centro portátil de diagnóstico y rescate para PCs (Windows PowerShell, macOS y Ubuntu/Linux por LAN, Tailscale o cable USB Tethering sin Wi-Fi), otros teléfonos Android (por cable USB-C OTG vía puente `UsbManager` de Antigravity o Depuración Inalámbrica Wi-Fi/Hotspot) y consolas USB-Serial UART.",
+        "source": {
+          "archive": {
+            "url": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/plugins/agy-device-hub/agy-device-hub.zip?v=1.0.0",
+            "sha256": "ecd410b0710e9675f2daf79c27e06e4ffab78291e264bf3accecde8b5a89b95b"
+          }
+        },
+        "plugin": {},
+        "logo": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/plugins/agy-device-hub/logo.svg?v=1.0.0",
+        "version": "1.0.0",
+        "_androidNative": true
+      },
+      "plugin": {
+        "name": "agy-device-hub",
+        "displayName": "AGY Device Hub (Rescue Bridge)",
+        "version": "1.0.0",
+        "logo": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/plugins/agy-device-hub/logo.svg?v=1.0.0",
+        "description": "14 herramientas MCP nativas en Rust ARM64 + CLI `agy-hub`: centro portátil de diagnóstico y rescate para PCs (Windows PowerShell, macOS y Ubuntu/Linux por LAN, Tailscale o cable USB Tethering sin Wi-Fi), otros teléfonos Android (por cable USB-C OTG vía puente `UsbManager` de Antigravity o Depuración Inalámbrica Wi-Fi/Hotspot) y consolas USB-Serial UART.",
+        "readme": "# AGY Device Hub (Rescue Bridge) v1.0.0 — Centro Portátil de Diagnóstico en Rust ARM64\n\n**`agy-device-hub` (`v1.0.0`)** convierte a **Antigravity for Android** en una estación portátil plug-and-play para descubrir, diagnosticar y reparar **otros dispositivos** (**Windows, macOS, Ubuntu/Linux, otros teléfonos Android y consolas USB-Serial UART**) directamente desde tu teléfono con la menor configuración manual posible.\n\n---\n\n## ¿Qué resuelve?\n\n1. **Diagnóstico de PCs (Windows, macOS y Ubuntu/Linux) por Wi-Fi, Tailscale o Cable USB:**\n   - **Sin Wi-Fi ni router (USB Tethering):** conecta el teléfono por cable USB a cualquier PC, activa *Anclaje de red por USB* en Android y ejecuta `hub_discover`: detecta automáticamente la interfaz `rndis0`/`usb0`, la IP de la PC y sus puertos activos (`SSH:22`, `WinRM:5985`, `RDP:3389`).\n   - **Onboarding en 1 línea (`hub_bootstrap_script`):** genera un comando listo para copiar y pegar (PowerShell Admin en Windows, Bash/Zsh en macOS y Ubuntu) con la llave Ed25519 dedicada de tu teléfono (`~/.ssh/agy_device_hub_ed25519`).\n   - **Triage cross-OS en 1 llamada (`pc_diagnose`):** detecta el sistema operativo automáticamente y recopila CPU/RAM, discos, procesos pesados, servicios caídos, errores recientes (*Event Viewer* / `journalctl` / `log show`), red y batería/temperatura.\n   - **Ejecución segura (`pc_exec` + `pc_file_transfer`):** en Windows codifica PowerShell automáticamente en UTF-16LE Base64 (`-EncodedCommand`) para evitar errores de comillas/Unicode, bloquea comandos destructivos sin confirmación explícita y transfiere logs/scripts vía SCP.\n\n2. **Diagnóstico de otros teléfonos Android (Cable USB-C OTG o Depuración Inalámbrica):**\n   - **Cable USB-C OTG directo (`otg_usb_list`, `otg_usb_connect`):** se integra con el puente `UsbManager` del APK de Antigravity (`127.0.0.1:45159` o `~/.gemini/runtime/usb-otg-bridge.json`), solicita el permiso USB nativo, abre el túnel local TCP↔USB Bulk y ejecuta `adb connect` automáticamente (con opción `--tcpip` para desconectar el cable después).\n   - **Sin cables por Wi-Fi o Hotspot (`remote_android_connect`):** descubrimiento mDNS sin consumo de batería y emparejamiento/reconexión ADB inalámbrica aislando por completo tu loopback local (`127.0.0.1:5555` / `emulator-5554`).\n   - **Triage remoto completo (`remote_android_diagnose`, `remote_android_exec`):** batería/temperatura, almacenamiento, RAM, procesos, buffer de crashes (`logcat -b crash`), capturas de pantalla PNG para inspección visual, instalación de APKs y transferencia de archivos.\n\n3. **Consolas USB-Serial UART por OTG (`otg_serial_exec`):**\n   - Comunícate con routers, Raspberry Pi, placas Linux o microcontroladores ESP32 mediante adaptadores `CH340`, `FTDI`, `CP210x` o `CDC-ACM` a través del túnel serial del puente OTG.\n\n---\n\n## 14 Herramientas MCP Nativas\n\n| Categoría | Herramientas |\n| :--- | :--- |\n| **Hub & Descubrimiento** | `hub_status`, `hub_setup`, `hub_discover`, `hub_profile_manage`, `hub_bootstrap_script` |\n| **PCs (SSH / PowerShell / Bash)** | `pc_diagnose`, `pc_exec`, `pc_file_transfer` |\n| **Puente USB OTG (APK)** | `otg_usb_list`, `otg_usb_connect`, `otg_serial_exec` |\n| **Android Remoto (OTG / Wi-Fi)** | `remote_android_connect`, `remote_android_diagnose`, `remote_android_exec` |\n\n## Inicio Rápido\n\n```bash\nagy-hub-setup                  # Instala openssh + android-tools y crea llave Ed25519\nagy-hub discover               # Escanea USB Tethering, LAN mDNS, Tailscale y USB OTG\nagy-hub bootstrap windows      # Genera 1-liner PowerShell para vincular un PC Windows\nagy-hub otg list               # Lista dispositivos USB OTG expuestos por el APK\nagy-hub android diag           # Diagnóstico rápido del Android remoto/OTG conectado\n```\n",
+        "skills": [
+          {
+            "name": "agy-device-hub",
+            "description": "Native Android ARM64 portable IT diagnostic and rescue hub for inspecting and repairing external PCs (Windows, macOS, Ubuntu/Linux over LAN, Tailscale, or USB Tethering) and external Android phones (over Wireless Debugging Wi-Fi/Hotspot or direct USB-C OTG cable via Antigravity's APK UsbManager bridge, plus USB-Serial UART consoles). Use whenever discovering, onboarding, diagnosing, transferring logs, or repairing other devices from Android."
+          }
+        ],
+        "rules": [
+          {
+            "title": "AGENTS.md",
+            "metadata": {
+              "tags": [
+                "plugin_rule"
+              ]
+            },
+            "source": "CORTEX_MEMORY_SOURCE_USER",
+            "textMemory": {
+              "content": "# AGY Device Hub (Rescue Bridge) Rules — Android ARM64\n\nWhen the `agy-device-hub` plugin is enabled on Antigravity for Android:\n\n1. **Prefer Native `agy-device-hub` Rust MCP Tools for External Device Diagnostics & Repair:**\n   - Use `agy-device-hub` (`hub_discover`, `hub_bootstrap_script`, `hub_profile_manage`, `pc_diagnose`, `pc_exec`, `pc_file_transfer`, `otg_usb_list`, `otg_usb_connect`, `otg_serial_exec`, `remote_android_connect`, `remote_android_diagnose`, `remote_android_exec`) whenever inspecting or repairing **other devices** (Windows, macOS, Ubuntu/Linux PCs, other Android phones, or USB-Serial consoles).\n   - Keep `agy-adb-bridge` strictly for local host `uid=2000(shell)` (`127.0.0.1:5555` / `rish`) operations on this phone; never disconnect `127.0.0.1:5555` when managing external Android devices.\n\n2. **Triage First, Repair With Consent:**\n   - Start every cross-device diagnosis with read-only inspection (`pc_diagnose` or `remote_android_diagnose`) before changing system services, deleting files, installing packages, or rebooting a target machine.\n   - Never pass `allow_destructive: true` to `pc_exec` or trigger `remote_android_exec(action: \"reboot\")` without explicit user confirmation.\n\n3. **Zero-Friction Transports (Wi-Fi, USB Tethering, and USB-C OTG):**\n   - For PCs without Wi-Fi/router access, guide the user to plug in a USB cable and enable **USB Tethering** on Android, then run `hub_discover` to auto-detect the PC IP over `rndis0`/`usb0`.\n   - For external Android phones over **USB-C OTG**, call `otg_usb_list` and `otg_usb_connect` (which talk to Antigravity APK's `UsbManager` bridge at `127.0.0.1:45159` or `$HOME/.gemini/runtime/usb-otg-bridge.json`). If the APK bridge is offline, inform the user cleanly and offer Wireless Debugging (LAN or Hotspot) via `remote_android_connect` as an immediate fallback.\n\n4. **Android Sandbox Safety:**\n   - Never modify, overwrite, or delete anything inside `/data/user/0/com.agy/files/runtime/bin/`; CLI wrappers live exclusively in `$PREFIX/bin/{agy-hub,agy-hub-setup}` and keys in `$HOME/.ssh/agy_device_hub_ed25519` (`0600`).\n"
+            }
+          }
+        ],
+        "mcpServers": [
+          {
+            "serverName": "agy-device-hub",
+            "originalServerName": "agy-device-hub",
+            "pluginName": "agy-device-hub",
+            "pluginVersion": "1.0.0"
+          }
+        ],
+        "suggestedPrompts": [
+          "Escanea la red, el cable USB Tethering y puertos USB OTG para descubrir dispositivos conectables",
+          "Genera el comando de 1 linea para vincular mi PC Windows, macOS o Ubuntu y ejecuta un diagnostico completo",
+          "Conecta otro telefono Android por cable USB OTG o Depuracion Inalambrica y revisa bateria, crashes y almacenamiento"
         ]
       }
     }

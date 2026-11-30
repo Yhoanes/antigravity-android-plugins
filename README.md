@@ -8,6 +8,7 @@
     <code>ARM64 v8.0-A+</code> &nbsp;&bull;&nbsp;
     <code>Blender 5.0 3D + GPU Video (Rust)</code> &nbsp;&bull;&nbsp;
     <code>PeakCut Live &amp; AI Clipper (Rust)</code> &nbsp;&bull;&nbsp;
+    <code>AGY Device Hub / Rescue Bridge (Rust)</code> &nbsp;&bull;&nbsp;
     <code>Remotion 4.0 Studio (Rust)</code> &nbsp;&bull;&nbsp;
     <code>Craft Anything + Ghidra 12.1.4</code> &nbsp;&bull;&nbsp;
     <code>CLI-Anything Studio &amp; Hub (Rust)</code> &nbsp;&bull;&nbsp;
@@ -69,6 +70,7 @@ https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/catal
 | **13** | **ARTEX Blue-Team Defense & Triage** | `antigravity-plugins-official/plugin/artex-defense` | `1.0.0` | **6 native ARM64 Rust MCP tools + Official `detections/` Suite:** Evaluates **9 Sigma rules** (5 atomic + 4 behavioral velocity/fan-out correlations) & **Suricata IDS SIDs (`1000001`–`1000003`)**, exports verified **MISP JSON / SIEM CSV IoCs**, maps **MITRE ATT&CK v16** coverage + API hardening checklists, and runs read-only **Host Forensic Triage** (with optional Shizuku `rish`). |
 | **14** | **CLI-Anything Studio & Hub** | `antigravity-plugins-official/plugin/cli-anything` | `1.0.0` | **10 native ARM64 Rust MCP tools + Ported `HKUDS/CLI-Anything` & `cli-hub v0.4.1`:** Instant Rust search & `<3s` streaming tarball installer for **103+ agent-native CLIs** & **5 Capability Matrices** (with Android ARM64 `native_ready`/`remote_api`/`desktop_gui` classifier, `agy-fix-paths` & `SKILL.md` auto-sync), plus full **PEP 420 `cli_anything.<app>` Harness Scaffolder & `52/52` `HARNESS.md` Validator**. |
 | **15** | **PeakCut Pro: Live & AI Clipper** | `antigravity-plugins-official/plugin/peakcut` | `1.0.0` | **12 native ARM64 Rust MCP tools + Enhanced `PeakCut` Live & VOD Engine:** **Hot Live Stream Clipping** (*YouTube Live, Twitch & Kick* while broadcasting via rolling buffer + loudness/chat/`"clipea"` triggers), **`auto_face` Active-Speaker 9:16 Tracking**, `gameplay` PiP & `split` layouts, native **Spanish (`es`) & 25-lang Bionic `sherpa-onnx` + Groq Whisper**, GPU `h264_mediacodec`, Web Studio (`127.0.0.1:8765`) & **Whop Content Rewards** prep. |
+| **16** | **AGY Device Hub (Rescue Bridge)** | `antigravity-plugins-official/plugin/agy-device-hub` | `1.0.0` | **14 native ARM64 Rust MCP tools + `agy-hub` CLI:** Portable cross-device IT diagnostic & rescue hub for **Windows, macOS & Ubuntu/Linux PCs** (LAN, Tailscale & zero-Wi-Fi **USB Tethering** auto-discovery, 1-line Ed25519 onboarding, cross-OS health triage, Base64 UTF-16LE PowerShell & SCP), **other Android phones** (direct **USB-C OTG** via Antigravity APK `UsbManager` bridge `127.0.0.1:45159` or Wireless Debugging Wi-Fi/Hotspot), and **USB-Serial UART** consoles. |
 
 ---
 
@@ -89,6 +91,7 @@ Each plugin connects its MCP server immediately upon installation (`<1s` zero-da
 | **Remotion Studio Android** | `agy-remotion-setup` *(o vía chat con `remotion_setup`; el servidor MCP en Rust arranca al instante)* | Instala `chromium` + `ffmpeg` ARM64, configura el motor compartido **Remotion `v4.0.544`** en `$PREFIX/opt/remotion-engine` y enlaza `@remotion/compositor-linux-arm64-musl` con su micro-runtime `musl` (`~2 MB`). |
 | **CLI-Anything Studio & Hub** | `cli-anything setup` *(o vía chat con `cli_anything_setup`; las 10 herramientas MCP en Rust arrancan al instante)* | Instala `click`, `requests`, `pytest`, `prompt_toolkit` y el gestor oficial **`cli-anything-hub v0.4.1`** con sus 5 Matrices de Capacidades, aplica `agy-fix-paths` y precarga los +103 CLIs en `~/.cli-hub`. |
 | **PeakCut Pro: Live & AI Clipper** | `peakcut setup` *(o vía chat con `peakcut_setup`; las 12 herramientas MCP en Rust arrancan al instante)* | Instala `FastAPI`/`Uvicorn`/`SQLAlchemy`, enlaza **`sherpa-onnx v2.0.2` Android Bionic** (`$PREFIX/opt/sherpa-onnx`), levanta el Dashboard Web en `127.0.0.1:8765` y habilita descarga de modelos offline en **Español (`102 MB`)** o **Inglés (`103 MB`)**. |
+| **AGY Device Hub (Rescue Bridge)** | `agy-hub-setup` *(o vía chat con `hub_setup`; las 14 herramientas MCP en Rust arrancan al instante)* | Instala `openssh` + `android-tools` vía `pkg`, genera la llave Ed25519 dedicada (`~/.ssh/agy_device_hub_ed25519`), instala los wrappers `$PREFIX/bin/{agy-hub,agy-hub-setup}` y se enlaza automáticamente con el puente USB OTG del APK (`127.0.0.1:45159`). |
 
 ---
 
