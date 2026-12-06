@@ -199,16 +199,16 @@
         "marketplace": "antigravity-plugins-official",
         "id": "antigravity-plugins-official/plugin/chrome-devtools-plugin",
         "displayName": "Chrome DevTools",
-        "description": "Android ARM64 headless Chromium automation, DOM/network inspection, and Core Web Vitals debugging via Chrome DevTools MCP.",
+        "description": "Android ARM64 Chromium automation, DOM/network/LCP debugging, and a built-in interactive Live Browser MCP App panel (shared 127.0.0.1:9222 CDP session with real-time view, LAN/localhost access & touch/keyboard takeover).",
         "source": {
           "archive": {
-            "url": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/plugins/chrome-devtools-plugin/chrome-devtools-plugin.zip?v=1.10.4",
-            "sha256": "51708a163158433c6eced6cfeef6fbdee035d5d171f51b73c044ff736393967b"
+            "url": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/plugins/chrome-devtools-plugin/chrome-devtools-plugin.zip?v=2.0.0",
+            "sha256": "055c7a64d5234d9dc5ed66d2c3ad3da819429ba66d543284d7ed318e04aaa36c"
           }
         },
         "plugin": {},
         "logo": "https://www.gstatic.com/images/branding/productlogos/chrome/v7/192px.svg",
-        "version": "1.10.4-android",
+        "version": "2.0.0-android",
         "_androidNative": true
       },
       {
@@ -410,16 +410,16 @@
         "marketplace": "antigravity-plugins-official",
         "id": "antigravity-plugins-official/plugin/chrome-devtools-plugin",
         "displayName": "Chrome DevTools",
-        "description": "Android ARM64 headless Chromium automation, DOM/network inspection, and Core Web Vitals debugging via Chrome DevTools MCP.",
+        "description": "Android ARM64 Chromium automation, DOM/network/LCP debugging, and a built-in interactive Live Browser MCP App panel (shared 127.0.0.1:9222 CDP session with real-time view, LAN/localhost access & touch/keyboard takeover).",
         "source": {
           "archive": {
-            "url": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/plugins/chrome-devtools-plugin/chrome-devtools-plugin.zip?v=1.10.4",
-            "sha256": "51708a163158433c6eced6cfeef6fbdee035d5d171f51b73c044ff736393967b"
+            "url": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/plugins/chrome-devtools-plugin/chrome-devtools-plugin.zip?v=2.0.0",
+            "sha256": "055c7a64d5234d9dc5ed66d2c3ad3da819429ba66d543284d7ed318e04aaa36c"
           }
         },
         "plugin": {},
         "logo": "https://www.gstatic.com/images/branding/productlogos/chrome/v7/192px.svg",
-        "version": "1.10.4-android",
+        "version": "2.0.0-android",
         "_androidNative": true
       },
       "plugin": {
@@ -450,17 +450,29 @@
             "description": "Uses Chrome DevTools MCP for inspecting, debugging, and testing cookies, session state, authentication issues, and cookie consent compliance."
           }
         ],
-        "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer",
+        "description": "Android ARM64 Chromium automation, DOM/network/LCP debugging, and a built-in interactive Live Browser MCP App panel (shared 127.0.0.1:9222 CDP session with real-time view, LAN/localhost access & touch/keyboard takeover).",
         "logo": "https://www.gstatic.com/images/branding/productlogos/chrome/v7/192px.svg",
-        "version": "1.10.4-android",
+        "version": "2.0.0-android",
         "displayName": "Chrome DevTools",
         "mcpServers": [
           {
             "serverName": "chrome-devtools",
             "originalServerName": "chrome-devtools",
             "pluginName": "chrome-devtools-plugin",
-            "pluginVersion": "1.10.3-android"
+            "pluginVersion": "2.0.0-android"
+          },
+          {
+            "serverName": "live-browser",
+            "originalServerName": "live-browser",
+            "pluginName": "chrome-devtools-plugin",
+            "pluginVersion": "2.0.0-android"
           }
+        ],
+        "readme": "# Chrome DevTools + Live Browser (`v2.0.0-android`)\n\nOfficial **Chrome DevTools MCP** adapted for **Antigravity for Android (ARM64)**, now upgraded with an interactive **Live Browser** MCP App panel directly inside Antigravity's side pane (`Overview / + → Live Browser`) and sidebar — with **0 MB** added to the base APK.\n\n## What's Included\n\n- **Interactive Live Browser Panel (`live-browser` MCP App):** Watch the agent navigate in real time, browse `localhost` and local LAN/router pages (`192.168.x.x`), switch tabs, toggle Mobile/Desktop viewports, and take over anytime via touch click, swipe-scroll, and keyboard input to sign in or complete CAPTCHAs.\n- **Shared Loopback CDP Session (`127.0.0.1:9222`):** Both `chrome-devtools` and `live-browser` attach to the exact same local ARM64 Chromium instance and persistent profile (stored privately under `plugin_data/`), keeping cookies, logins, and tabs 100% synchronized.\n- **Full Chrome DevTools MCP Toolset + 6 Official Skills:** DOM snapshots, network/cookie inspection, Core Web Vitals (LCP), accessibility auditing, memory leak debugging, and troubleshooting.\n\n## One-Time Setup (On Demand)\n\nInstall ARM64 Node.js and Chromium once inside Antigravity's terminal:\n\n```bash\npkg update && pkg install nodejs chromium\n```\n\nThen open **Live Browser** from the side pane `+` menu or ask the agent to call `open_live_browser`.\n",
+        "suggestedPrompts": [
+          "Open the Live Browser panel and navigate to http://localhost:3000 so I can watch and interact live",
+          "Open my router admin page (http://192.168.1.1) in Live Browser so I can sign in and inspect it together",
+          "Audit the active page in Chrome DevTools for Core Web Vitals (LCP), console errors, and accessibility issues"
         ]
       }
     },
